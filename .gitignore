@@ -1,0 +1,40 @@
+/.metadata/
+# Java class files & compiled resources
+*.class
+*.ear
+*.war
+*.rar
+
+# Maven build directory
+target/
+
+# Gradle build directory
+build/
+.gradle/
+
+# Eclipse IDE
+.settings/
+.project
+.classpath
+.metadata/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# NetBeans IDE
+nbproject/private/
+build/
+nbbuild/
+dist/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
